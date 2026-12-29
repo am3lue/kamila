@@ -1,0 +1,72 @@
+[2J[H[1m[32m╭──── [0mKamila Agent Mode[1m[32m ───────────────────────────────────────────╮[22m[39m[0m[22m[39m[1m[32m
+[1m[32m│[22m[39m  [96mType your request naturally. Kamila can use tools to help you.[0m  [1m[32m│[22m[39m
+[1m[32m│[22m[39m                                                                  [1m[32m│[22m[39m
+[1m[32m│[22m[39m  [1mCommands:[0m                                                       [1m[32m│[22m[39m
+[1m[32m│[22m[39m  [33m/help[0m     - Show available commands                             [1m[32m│[22m[39m
+[1m[32m│[22m[39m  [33m/clear[0m    - Clear the screen                                    [1m[32m│[22m[39m
+[1m[32m│[22m[39m  [33m/thinking[0m - Toggle the thinking display                         [1m[32m│[22m[39m
+[1m[32m│[22m[39m  [33m/exit[0m     - Return to main menu                                 [1m[32m│[22m[39m
+[1m[32m│[22m[39m                                                                  [1m[32m│[22m[39m
+[0m[1m[32m╰──────────────────────────────────────────────────────────────────╯[22m[39m[0m[0m
+
+
+[32;1mUser [kamila] > [0m[33;3mThinking...[39;23m                    
+[90;1m💭 Thinking:[39;22m
+[90;3mOkay, the user greeted me with "hi," which is pretty casual and straightforward. They asked to respond in plain natural language without any jargon or technical terms. Since I'm supposed to provide a summary and keep it concise, I should acknowledge their greeting and offer assistance in a friendly manner.[39;23m
+[90;3m[39;23m
+[90;3mI need to make sure my response is warm, encouraging them to ask for help, and include something about staying connected if they need it. It's important to keep the tone positive and supportive without any emojis or extra text. So, I'll say something like "Hello! My name is Kamila. I'm here to help you with whatever you need." That covers all the points and stays within the guidelines.[39;23m
+
+
+[34m╭──── [0mKamila[34m ────────────────────────────────────────────────────────────────╮[39m[0m[39m
+[34m│[39m  Hello! My name is Kamila. I'm here to help you with whatever you need.    [34m│[39m
+[0m[34m╰────────────────────────────────────────────────────────────────────────────╯[39m[0m[0m
+
+
+
+[32;1mUser [kamila] > [0m[34m🛠️  Using tool: [39m[1mlist_tasks[22m
+[90m   ↳ Tool executed successfully[39m
+
+[34;1m✅ Tasks:[39;22m
+Pending Tasks:
+- [1] Complete project documentation (Priority: 3)
+- [2] Review code changes (Priority: 2)
+- [3] Plan next sprint (Priority: 1)
+
+
+[32;1mUser [kamila] > [0m[34m🛠️  Using tool: [39m[1mrun_shell_command[22m
+
+⚠️  SECURITY ALERT: The agent wants to execute the following command:
+   ls -la '/home/blue/Desktop'
+Do you want to allow this? (y/N): [90m   ↳ Tool executed successfully[39m
+
+[34;1m💻 Command output:[39;22m
+total 8
+drwxr-xr-x 1 blue blue  372 Des  2 15:55 .
+drwxr-xr-x 1 blue blue  822 Des  4 12:06 ..
+drwxr-xr-x 1 blue blue  154 Nov 10 20:59 alfietz-branding
+drwxr-xr-x 1 blue blue  408 Nov 30 13:20 Alfietzsth
+drwxr-xr-x 1 blue blue  238 Nov 29 20:49 BNB-OmniPilot
+drwxr-xr-x 1 blue blue  128 Des  1 07:37 ca
+drwxr-xr-x 1 blue blue  182 Des  3 07:43 codes
+drwxr-xr-x 1 blue blue    6 Nov 25 10:01 codesn
+-rw-r--r-- 1 blue blue   50 Nov 23 20:29 .directory
+-rw------- 1 blue blue 1169 Nov 18 17:02 .env
+drwxr-xr-x 1 blue blue  166 Nov 23 21:21 kamila
+drwxr-xr-x 1 blue blue  836 Des  1 11:46 mandisync
+drwxr-xr-x 1 blue blue  536 Des  1 09:58 New Folder
+drwxr-xr-x 1 blue blue  638 Nov 23 22:48 NorLueAI
+drwxr-xr-x 1 blue blue  524 Nov 24 19:28 opencode
+drwxr-xr-x 1 blue blue   38 Jul  5 11:29 orgz
+drwxr-xr-x 1 blue blue  132 Mei 16  2026 Papa
+drwxr-xr-x 1 blue blue   60 Nov  5 07:12 present
+drwxr-xr-x 1 blue blue   14 Nov 10 07:09 scripts
+drwxr-xr-x 1 blue blue  666 Des  1 10:29 SUMAAAAA
+drwxr-xr-x 1 blue blue    0 Nov 27 05:27 thinkgreen
+drwxr-xr-x 1 blue blue  292 Nov 28 16:31 Thinkgreentz
+drwxr-xr-x 1 blue blue  156 Nov 23 22:48 trading
+drwxr-xr-x 1 blue blue   18 Nov 25 10:01 trial
+drwxr-xr-x 1 blue blue  260 Nov 30 08:17 utumbo
+drwxr-xr-x 1 blue blue  170 Des  2 19:51 zima moto
+
+
+[32;1mUser [kamila] > [0m[90mExiting Agent Mode...[39m

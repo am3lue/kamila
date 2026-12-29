@@ -1,0 +1,83 @@
+{
+  "accuracy_percent": 40.0,
+  "results": [
+    {
+      "thinking": "",
+      "done_reason": "exception",
+      "latency_seconds": 181.76,
+      "id": "exact-banana",
+      "detail": "request failed: ERROR: HTTP.Exceptions.TimeoutError(180)",
+      "category": "instruction",
+      "passed": false,
+      "index": 1,
+      "prompt": "Reply with exactly the word BANANA and nothing else.",
+      "response": "ERROR: HTTP.Exceptions.TimeoutError(180)"
+    },
+    {
+      "thinking": "",
+      "done_reason": "exception",
+      "latency_seconds": 180.1,
+      "id": "five-word-cat",
+      "detail": "request failed: ERROR: HTTP.Exceptions.TimeoutError(180)",
+      "category": "instruction",
+      "passed": false,
+      "index": 2,
+      "prompt": "Write a sentence about cats. It must contain exactly 5 words.",
+      "response": "ERROR: HTTP.Exceptions.TimeoutError(180)"
+    },
+    {
+      "thinking": "Okay, so I need to figure out how to respond to this user's request. They asked for the word \"ALPHA\" in uppercase and \"beta\" in lowercase, separated by a hyphen. But wait, they also mentioned that I should output nothing else and follow any format instruction exactly. Hmm, that seems a bit confusing.\n\nFirst, let me break it down. The user wants the word \"ALPHA\" in uppercase. So that would be \"ALPHA\". Then they want the word \"beta\" in lowercase. So that's \"beta\". Now, they want these two words separated by a hyphen. So putting it together, it should be \"ALPHA-beta\".\n\nBut wait, the user also said to output nothing else and follow any format instruction exactly. That means I shouldn't add anything else after the response. So I just need to provide the two words separated by a hyphen in that specific format.\n\nI should make sure that I'm not missing any instructions. The user didn't ask for anything else, just to provide the response in that exact format. So my final answer should be \"ALPHA-beta\" without any additional text or explanations.\n\nI think that's it. It seems straightforward, but I want to make sure I'm following all the guidelines correctly. No extra words or explanations, just the response as specified.",
+      "done_reason": "stop",
+      "latency_seconds": 71.06,
+      "id": "alpha-beta",
+      "detail": "exact match",
+      "category": "instruction",
+      "passed": true,
+      "index": 3,
+      "prompt": "Output the word ALPHA in uppercase, then the word beta in lowercase, separated by a hyphen. Output nothing else.",
+      "response": "ALPHA-beta"
+    },
+    {
+      "thinking": "Okay, so I need to figure out the three primary colors of light that a tool can use. Hmm, I remember from school that primary colors are the basic colors we see when looking around us. But wait, those are for color mixing, right? Like red, blue, and green make up all the colors we see. But this question is about light colors used in tools or software.\n\nI think the user is asking about additive primary colors of light. Maybe they're working with something that uses light colors for design or programming. I'm not entirely sure, but I'll try to recall.\n\nPrimary colors in color mixing are red, blue, and green because they can be combined to make all other colors. But for light colors used in tools, perhaps it's different. Maybe the user is referring to specific light wavelengths that are commonly used in programming or UI design.\n\nWait, I remember that in programming, especially with JavaScript and HTML, colors are often specified using hexadecimal values. The primary colors might be related to the color space used there. Hexadecimal color codes use combinations of red, green, and blue (RGB). So maybe the primary colors are red (#FF0000), green (#00FF00), and blue (#0000FF).\n\nBut I'm not entirely sure if those are the actual primary colors for light in tools. Maybe there's another way to think about it. Perhaps the user is referring to the additive primary colors of light, which are red, green, and blue. That makes sense because these are the primary colors we see when looking around us.\n\nWait, but in programming or UI design, sometimes they use different color spaces. For example, in CSS, colors are defined using the RGB color model. So maybe the primary colors for light in tools are still red, green, and blue.\n\nI'm a bit confused now. Let me try to think differently. The user mentioned that the tool uses additive primary colors of light. So perhaps they're referring to specific wavelengths or frequencies that are used in the tool's functionality or design.\n\nI know that light has different wavelengths, like red is around 650-750 nm, green around 550-650 nm, and blue around 450-495 nm. Maybe the tool uses these specific wavelengths for certain features or colors in its UI.\n\nBut I'm not sure if that's what the user is asking. They might be referring to the primary colors of light in a different context, like color theory or programming languages.\n\nI think I'll go with the standard primary colors of light, which are red, green, and blue. That seems to align with what the user is asking about additive primary colors of light.",
+      "done_reason": "stop",
+      "latency_seconds": 61.41,
+      "id": "primary-colors",
+      "detail": "correct additive primaries",
+      "category": "instruction",
+      "passed": true,
+      "index": 4,
+      "prompt": "List the three additive primary colors of light. Use a comma-separated list with no other text.",
+      "response": "red, green, blue"
+    },
+    {
+      "thinking": "Okay, I need to translate \"thank you\" into French and provide a one-word answer. Let me think about the correct French word for \"thank you.\" \n\nI remember that in French, \"grins\" is the direct translation of \"thank you.\" It's commonly used in casual conversations. So, using \"grins\" should be appropriate here.\n\nI should make sure that the word is in French and only one word. No need for any additional phrases or explanations since it's a straightforward translation.\n\nSo, the answer should be \"grins.\"",
+      "done_reason": "stop",
+      "latency_seconds": 31.24,
+      "id": "french-thanks",
+      "detail": "missing merci",
+      "category": "instruction",
+      "passed": false,
+      "index": 5,
+      "prompt": "Translate 'thank you' into French. Answer with one word only.",
+      "response": "grins"
+    }
+  ],
+  "persona": false,
+  "timestamp": "2026-12-05T20:52:53.637",
+  "failed": 3,
+  "passed": 2,
+  "total": 5,
+  "temperature": 0.0,
+  "wrongness_percent": 60.0,
+  "elapsed_seconds": 528.41,
+  "categories": {
+    "instruction": {
+      "failed": 3,
+      "passed": 2,
+      "total": 5
+    }
+  },
+  "think": false,
+  "host": "http://localhost:11434",
+  "model": "kamila:latest"
+}

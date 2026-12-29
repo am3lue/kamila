@@ -416,7 +416,7 @@ Monitor system resources in real-time (placeholder)
 """
 function monitor_resources(duration::Int=60)
     println("🔍 Monitoring system resources for $duration seconds...")
-    println("Press Ctrl+C to stop monitoring")
+    println("(Ctrl+C is disabled; monitoring stops automatically)")
     println()
     
     try

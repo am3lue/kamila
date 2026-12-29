@@ -1,0 +1,63 @@
+
+[17118] signal 15: Terminated
+in expression starting at /home/blue/Desktop/kamila/src/Kamila.jl:126
+unknown function (ip: 0x619b1dea08f0) at /usr/bin/../lib/libc.so.6
+unknown function (ip: 0x619b1de94c78) at /usr/bin/../lib/libc.so.6
+pthread_cond_wait at /usr/bin/../lib/libc.so.6 (unknown line)
+uv_cond_wait at /usr/bin/../lib/julia/libjulia-internal.so.1.13 (unknown line)
+ijl_task_get_next at /usr/bin/../lib/julia/libjulia-internal.so.1.13 (unknown line)
+unknown function (ip: 0x619b06623f35) at /usr/lib/julia/sys.so
+unknown function (ip: 0x619b057c2f2f) at /usr/lib/julia/sys.so
+unknown function (ip: 0x619b05369067) at /usr/lib/julia/sys.so
+unknown function (ip: 0x619b076b34cd) at /usr/lib/julia/sys.so
+unknown function (ip: 0x619b05c07c6a) at /usr/lib/julia/sys.so
+unknown function (ip: 0x619b07932d4e) at /usr/lib/julia/sys.so
+unknown function (ip: 0x619b1d267a81) at /usr/bin/../lib/julia/libjulia-internal.so.1.13
+unknown function (ip: (nil)) at (unknown file)
+unknown function (ip: 0x619b1dea08f2) at /usr/bin/../lib/libc.so.6
+epoll_pwait at /usr/bin/../lib/libc.so.6 (unknown line)
+unknown function (ip: 0x619b1d347104) at /usr/bin/../lib/julia/libjulia-internal.so.1.13
+uv_run at /usr/bin/../lib/julia/libjulia-internal.so.1.13 (unknown line)
+ijl_task_get_next at /usr/bin/../lib/julia/libjulia-internal.so.1.13 (unknown line)
+unknown function (ip: 0x619b06623f35) at /usr/lib/julia/sys.so
+unknown function (ip: 0x619b057c2f2f) at /usr/lib/julia/sys.so
+unknown function (ip: 0x619b068ee2df) at /usr/lib/julia/sys.so
+unknown function (ip: 0x619b05e294b0) at /usr/lib/julia/sys.so
+copyline at ./iobuffer.jl:994 [inlined]
+#readline#348 at ./io.jl:641 [inlined]
+readline at ./io.jl:641
+unknown function (ip: 0x619ab4174db6) at (unknown file)
+unknown function (ip: 0x619b0640beb5) at /usr/lib/julia/sys.so
+start_mask_mode at /home/blue/Desktop/kamila/src/security/mask.jl:29
+main at /home/blue/Desktop/kamila/src/Kamila.jl:83
+unknown function (ip: 0x619ab411d2a3) at (unknown file)
+unknown function (ip: 0x619b1d2618ec) at /usr/bin/../lib/julia/libjulia-internal.so.1.13
+unknown function (ip: 0x619b1d260fd0) at /usr/bin/../lib/julia/libjulia-internal.so.1.13
+unknown function (ip: 0x619b1d26205e) at /usr/bin/../lib/julia/libjulia-internal.so.1.13
+unknown function (ip: 0x619b1d2631f5) at /usr/bin/../lib/julia/libjulia-internal.so.1.13
+jl_toplevel_eval_flex at /usr/bin/../lib/julia/libjulia-internal.so.1.13 (unknown line)
+unknown function (ip: 0x619b1d27fb05) at /usr/bin/../lib/julia/libjulia-internal.so.1.13
+jl_toplevel_eval_flex at /usr/bin/../lib/julia/libjulia-internal.so.1.13 (unknown line)
+unknown function (ip: 0x619b1d27fb05) at /usr/bin/../lib/julia/libjulia-internal.so.1.13
+jl_toplevel_eval_flex at /usr/bin/../lib/julia/libjulia-internal.so.1.13 (unknown line)
+ijl_toplevel_eval at /usr/bin/../lib/julia/libjulia-internal.so.1.13 (unknown line)
+ijl_toplevel_eval_in at /usr/bin/../lib/julia/libjulia-internal.so.1.13 (unknown line)
+unknown function (ip: 0x619b075f3c92) at /usr/lib/julia/sys.so
+unknown function (ip: 0x619b0681e7e4) at /usr/lib/julia/sys.so
+unknown function (ip: 0x619b0785fd9d) at /usr/lib/julia/sys.so
+unknown function (ip: 0x619b06b6128b) at /usr/lib/julia/sys.so
+unknown function (ip: 0x619b06e4a09b) at /usr/lib/julia/sys.so
+unknown function (ip: 0x619b06e62211) at /usr/lib/julia/sys.so
+unknown function (ip: 0x619b073a0203) at /usr/lib/julia/sys.so
+unknown function (ip: 0x619b1d2a81de) at /usr/bin/../lib/julia/libjulia-internal.so.1.13
+jl_repl_entrypoint at /usr/bin/../lib/julia/libjulia-internal.so.1.13 (unknown line)
+main at julia (unknown line)
+unknown function (ip: 0x619b1de27780) at /usr/bin/../lib/libc.so.6
+__libc_start_main at /usr/bin/../lib/libc.so.6 (unknown line)
+_start at julia (unknown line)
+unknown function (ip: (nil)) at (unknown file)
+Allocations: 10517602 (Pool: 10517434; Big: 168); GC: 7
+[2J[H[94;1mHi, I'm Kamila.[39;22m
+[90mHow can I help you today? (Type 'exit' to quit)[39m
+
+[34mKamila > [39m

@@ -1,0 +1,35 @@
+{
+  "accuracy_percent": 100.0,
+  "results": [
+    {
+      "thinking": "Okay, so I need to figure out the capital of France. Hmm, where do I start? Well, I know that France is a country in Europe, and it's known for its diverse geography and history. The capital is a significant city because it's the administrative center of the country.\n\nI remember that Paris is often mentioned as the capital. But wait, isn't there another city that's also called Paris? Oh yeah, there's Paris itself. That might be confusing. I think the actual capital is actually a different place. Let me think... I believe it's not Paris anymore. Maybe it's something else.\n\nI recall that France used to have a different name for its capital, but now it's Paris. So, the current capital is indeed Paris. But wait, sometimes people refer to the old capital as Paris too. So, if someone asks about the capital of France, they might be referring to the old one. But in modern terms, it's still Paris.\n\nI should make sure I'm not mixing up any other cities. Let me think about other capitals in Europe. For example, London is the capital of the UK, and Berlin is the capital of Germany. So, following that pattern, Paris is the capital of France.\n\nI also remember that Paris has a lot of historical significance. It was the capital for a long time and has been so ever since. So, it's safe to say that Paris remains the capital even though there are other capitals in Europe.\n\nWait, but I'm not entirely sure if there are any other capitals. Let me check my memory again. No, I don't think there are others. Paris is the only capital of France now.\n\nSo, putting it all together, the capital of France is Paris. Even though sometimes people refer to it as Paris itself, in modern terms, it's still Paris.",
+      "done_reason": "stop",
+      "latency_seconds": 89.96,
+      "id": "capital-france",
+      "detail": "contains paris",
+      "category": "factual",
+      "passed": true,
+      "index": 1,
+      "prompt": "What is the capital of France? Answer with one word.",
+      "response": "The capital of France is Paris."
+    }
+  ],
+  "persona": false,
+  "timestamp": "2026-12-05T12:50:08.446",
+  "failed": 0,
+  "passed": 1,
+  "total": 1,
+  "temperature": 0.0,
+  "wrongness_percent": 0.0,
+  "elapsed_seconds": 91.19,
+  "categories": {
+    "factual": {
+      "failed": 0,
+      "passed": 1,
+      "total": 1
+    }
+  },
+  "think": false,
+  "host": "http://localhost:11434",
+  "model": "kamila:latest"
+}

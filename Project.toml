@@ -5,6 +5,7 @@ authors = ["Kamila Assistant"]
 
 [deps]
 ArgParse = "c7e460c6-2fb9-53a9-8c5b-16f535851c63"
+Base64 = "2a0f44e3-6c83-55bd-87e4-b1978d98bd5f"
 Crayons = "a8cc5b0e-0ffa-5ad4-8c14-923d3ee1735f"
 Dates = "ade2ca70-3891-5945-98fb-dc099432e06a"
 FileWatching = "7b1f6079-737a-58dc-b8bc-7a2ca5c1b5ee"
@@ -15,9 +16,12 @@ Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
 Revise = "295af30f-e4ad-537b-8983-00126c2a3abe"
 SHA = "ea8e919c-243c-51af-8825-aaa63cd721ce"
 Term = "22787eb5-b846-44ae-b979-8e399b8463ab"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+URIParser = "30578b45-9adc-5946-b283-645ec420af67"
 
 [compat]
 ArgParse = "1.2.0"
+Base64 = "1.11.0"
 Crayons = "4.1.1"
 Dates = "1.11.0"
 FileWatching = "1.11.0"
@@ -28,4 +32,6 @@ Random = "1.11.0"
 Revise = "3.8.0"
 SHA = "0.7.0"
 Term = "2.0.7"
+Test = "1.11.0"
+URIParser = "0.4.1"
 julia = "1.9"

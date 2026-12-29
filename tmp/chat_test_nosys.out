@@ -1,0 +1,6 @@
+RUN 1 RESP: "Hi! How can I assist you today? 😊"
+      THINKLEN: 551
+RUN 2 RESP: "Hello! 😊 I'm here to help with whatever you need—whether it's a fun joke, a question, or just chatting! How can I assist you today?"
+      THINKLEN: 1168
+RUN 3 RESP: "Hello! 😕 How can I assist you today?"
+      THINKLEN: 1382

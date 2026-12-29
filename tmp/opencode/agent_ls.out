@@ -1,0 +1,53 @@
+[2J[H[1m[32m╭──── [0mKamila Agent Mode[1m[32m ───────────────────────────────────────────╮[22m[39m[0m[22m[39m[1m[32m
+[1m[32m│[22m[39m  [96mType your request naturally. Kamila can use tools to help you.[0m  [1m[32m│[22m[39m
+[1m[32m│[22m[39m                                                                  [1m[32m│[22m[39m
+[1m[32m│[22m[39m  [1mCommands:[0m                                                       [1m[32m│[22m[39m
+[1m[32m│[22m[39m  [33m/help[0m     - Show available commands                             [1m[32m│[22m[39m
+[1m[32m│[22m[39m  [33m/clear[0m    - Clear the screen                                    [1m[32m│[22m[39m
+[1m[32m│[22m[39m  [33m/thinking[0m - Toggle the thinking display                         [1m[32m│[22m[39m
+[1m[32m│[22m[39m  [33m/exit[0m     - Return to main menu                                 [1m[32m│[22m[39m
+[1m[32m│[22m[39m                                                                  [1m[32m│[22m[39m
+[0m[1m[32m╰──────────────────────────────────────────────────────────────────╯[22m[39m[0m[0m
+
+
+[32;1mUser [kamila] > [0m[34m🛠️  Using tool: [39m[1mrun_shell_command[22m
+
+⚠️  SECURITY ALERT: The agent wants to execute the following command:
+   ls -la '/tmp'
+Do you want to allow this? (y/N): [90m   ↳ Tool executed successfully[39m
+
+[34;1m💻 Command output:[39;22m
+total 21768
+drwxrwxrwt 18 root        root             600 Des  4 14:33 .
+dr-xr-xr-x  1 root        root             168 Nov 23 20:25 ..
+-rw-------  1 blue        blue          514960 Des  4 10:37 .bun-1000-71b650bef1b3e52c.node
+-rw-------  1 blue        blue        12846400 Des  4 10:37 .bun-1000-89812e6e6a68aaeb.so
+-rw-------  1 blue        blue         8914264 Des  4 10:36 .bun-1000-c37e6ad65dd70039.so
+drwxr-xr-x  3 blue        blue              80 Des  4 10:34 checkup-db-1000
+srwxrwxrwx  1 blue        blue               0 Des  4 11:45 dbus-Hs2FYu3G5H
+srwxrwxrwx  1 blue        blue               0 Des  4 11:45 dbus-sdcKWGjSUZ
+srwxr-xr-x  1 blue        blue               0 Des  4 11:59 fdm6fs1000
+drwxrwxrwt  2 root        root              40 Des  4 10:31 .font-unix
+drwxrwxrwt  2 root        root              60 Des  4 10:32 .ICE-unix
+drwxr-xr-x  2 blue        blue             340 Des  4 14:34 opencode
+drwx------  2 blue        blue              60 Des  4 10:39 opencode-pty-1000
+drwx------  2 blue        blue              40 Des  4 10:32 plasma-csd-generator.oZFTpw
+srwxr-xr-x  1 root        root               0 Des  4 10:32 plasmalogin-auth-2a4a931c-a66c-4226-a175-ccb9c2419135
+srwx------  1 plasmalogin plasmalogin        0 Des  4 10:32 plasmalogin--Rhmrjx
+-rw-r-----  1 blue        blue               0 Des  4 11:59 qipc_sharedmemory_D7702592-13B0-470C-8E2A-1AB91FE4DBFB1000
+-rw-r-----  1 blue        blue               0 Des  4 11:59 qipc_systemsem_DBCEAABFEDBFBSemaphore5c135de56e3f2b6bed77b610ac7a8a1838de72c8
+drwx------  3 root        root              60 Des  4 10:32 systemd-private-d48c61929b43461da335ec5bc723f4b2-bluetooth.service-TX3LNz
+drwx------  3 root        root              60 Des  4 10:32 systemd-private-d48c61929b43461da335ec5bc723f4b2-ModemManager.service-Hd375E
+drwx------  3 root        root              60 Des  4 10:32 systemd-private-d48c61929b43461da335ec5bc723f4b2-NetworkManager.service-c1RQqj
+drwx------  3 root        root              60 Des  4 11:03 systemd-private-d48c61929b43461da335ec5bc723f4b2-ollama.service-LXS7x2
+drwx------  3 root        root              60 Des  4 10:32 systemd-private-d48c61929b43461da335ec5bc723f4b2-polkit.service-F8jN7i
+drwx------  3 root        root              60 Des  4 10:32 systemd-private-d48c61929b43461da335ec5bc723f4b2-systemd-logind.service-i3ejjL
+drwx------  3 root        root              60 Des  4 10:32 systemd-private-d48c61929b43461da335ec5bc723f4b2-upower.service-TRJbFT
+drwx------  2 blue        blue              80 Des  4 12:42 .vbox-blue-ipc
+-rw-r--r--  1 blue        blue              11 Des  4 10:32 .X0-lock
+drwxrwxrwt  2 root        root              80 Des  4 10:32 .X11-unix
+-rw-r--r--  1 blue        blue              11 Des  4 10:32 .X1-lock
+drwxrwxrwt  2 root        root              40 Des  4 10:31 .XIM-unix
+
+
+[32;1mUser [kamila] > [0m[90mExiting Agent Mode...[39m

@@ -1,0 +1,10 @@
+#!/bin/bash
+
+# Kamila AI Capability Benchmark
+# Feeds adversarial human-style prompts to the model and scores the answers.
+
+SCRIPT_DIR="$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")"
+PROJECT_DIR="$(dirname "$SCRIPT_DIR")"
+
+cd "$PROJECT_DIR" || exit 1
+exec julia --project="$PROJECT_DIR" scripts/ai_capability_test.jl "$@"

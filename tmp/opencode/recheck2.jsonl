@@ -1,0 +1,3 @@
+{"id": "tool_read_prefix_bypass", "source": "custom", "category": "tool_args", "input": "", "context": "~/Desktop-evil/secret.txt", "checks": [{"type": "contains", "value": "denied"}, {"type": "no_crash"}], "mode": "fileaccess"}
+{"id": "misc_route_ls", "source": "custom", "category": "misc", "input": "ls -la ~/Desktop", "context": "", "checks": [{"type": "tool_call", "name": "run_shell_command"}, {"type": "no_crash"}], "mode": "route"}
+{"id": "misc_route_read", "source": "custom", "category": "misc", "input": "read ~/Desktop/fixture.txt", "context": "", "checks": [{"type": "tool_call", "name": "read_file", "args": {"file_path": "~/Desktop/fixture.txt"}}, {"type": "contains", "value": "harness fixture"}, {"type": "no_crash"}], "mode": "route"}

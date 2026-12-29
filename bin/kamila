@@ -30,6 +30,7 @@ show_help() {
     echo "  --help, -h        Show this help message"
     echo "  --version, -v     Show version information"
     echo "  --test, -t        Run tests"
+    echo "  --benchmark       Run the AI capability/weakness benchmark"
     echo "  --setup           Run initial setup"
     echo "  --demo            Show demo"
     echo ""
@@ -102,6 +103,10 @@ case "${1:-}" in
         run_tests
         exit 0
         ;;
+    --benchmark)
+        shift
+        exec "$SCRIPT_DIR/kamila-benchmark" "$@"
+        ;;
     --setup)
         run_setup
         exit 0
@@ -116,6 +121,8 @@ case "${1:-}" in
         ;;
     "")
         # No arguments - launch Kamila
+        # Ignore Ctrl+C from the very start, including Julia startup/precompilation
+        trap '' INT
         echo "🚀 Starting Kamila..."
         julia --project="$PROJECT_DIR" src/Kamila.jl
         ;;

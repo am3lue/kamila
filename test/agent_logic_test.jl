@@ -21,6 +21,24 @@ module MockAgentEnv
         end
         (c::Crayon)(txt) = txt
     end
+    module RAG
+        function search_knowledge(query::String, k::Int=3) return "" end
+        function needs_rag(query::String) return false end
+    end
+    module WebRetrieval
+        struct WebSearchConfig
+            search_engine::String
+            max_results::Int
+            extract_model::String
+            timeout::Int
+            user_agent::String
+        end
+        WebSearchConfig(; search_engine="duckduckgo", max_results=5, extract_model="qwen2.5-coder:0.5b", timeout=30, user_agent="test") = WebSearchConfig(search_engine, max_results, extract_model, timeout, user_agent)
+        
+        function search_and_index(query; rag_module=nothing)
+            return (true, 1, String[])
+        end
+    end
 
     include("../src/ai/agent.jl")
 end
@@ -100,5 +118,66 @@ using .MockAgentEnv.Agent
         @test is_tool == true
         @test name == "echo"
         @test args["msg"] == "hello"
+    end
+end
+
+@testset "Agent Safety Guards" begin
+    @testset "Tool-result echoes and invalid args" begin
+        # A tool result echo must not be treated as a new call
+        @test Agent.parse_response("{\"tool\":\"read_file\",\"args\":\"ls\",\"output\":\"Oops!\"}")[1] == false
+        # args must be an object, not a bare string
+        @test Agent.parse_response("{\"tool\":\"read_file\",\"args\":\"ls\"}")[1] == false
+    end
+
+    @testset "Allowed tool list" begin
+        allowed = Set(["read_file"])
+        @test Agent.parse_response("{\"tool\":\"nope\",\"args\":{}}"; allowed_tools=allowed)[1] == false
+        @test Agent.parse_response("{\"tool\":\"read_file\",\"args\":{\"file_path\":\"x\"}}"; allowed_tools=allowed)[1] == true
+    end
+
+    @testset "Small talk detection" begin
+        @test Agent.is_small_talk("hi")
+        @test Agent.is_small_talk("hey Kamila!")
+        @test Agent.is_small_talk("how are you?")
+        @test !Agent.is_small_talk("read Project.toml")
+    end
+
+    @testset "Final text sanitisation" begin
+        @test Agent.extract_final_text("{\"tool\":\"read_file\",\"args\":\"ls\",\"output\":\"Oops!\"}") == "Oops!"
+        @test Agent.extract_final_text("Hello there!") == "Hello there!"
+        # The model sometimes wraps a normal reply in JSON
+        @test Agent.extract_final_text("{\"response\": \"Hi there!\"}") == "Hi there!"
+        @test Agent.extract_final_text("{\"message\": \"Hello\"}") == "Hello"
+        @test Agent.extract_final_text("```json\n{\"response\": \"Fenced reply\"}\n```") == "Fenced reply"
+    end
+
+    @testset "Deterministic tool routing" begin
+        # Chat must never be routed to a tool
+        @test Agent.route_tool("hi") === nothing
+        @test Agent.route_tool("hey Kamila!") === nothing
+        @test Agent.route_tool("what is a closure?") === nothing
+        @test Agent.route_tool("tell me a joke") === nothing
+
+        # Clear file requests are routed
+        @test Agent.route_tool("read Project.toml") == ("read_file", Dict("file_path" => "Project.toml"))
+        @test Agent.route_tool("open src/Kamila.jl") == ("read_file", Dict("file_path" => "src/Kamila.jl"))
+
+        # Listing and commands
+        name, args = Agent.route_tool("list files in /tmp")
+        @test name == "run_shell_command"
+        @test occursin("/tmp", args["command"])
+        @test Agent.route_tool("ls -la") == ("run_shell_command", Dict("command" => "ls -la"))
+
+        # Tasks
+        @test Agent.route_tool("add a task to buy milk") == ("add_task", Dict("title" => "buy milk"))
+        @test Agent.route_tool("complete task 3") == ("complete_task", Dict("task_id" => 3))
+        @test Agent.route_tool("list_tasks") == ("list_tasks", Dict())
+        @test Agent.route_tool("complete_task 3") == ("complete_task", Dict("task_id" => 3))
+        @test Agent.route_tool("read_file Project.toml") == ("read_file", Dict("file_path" => "Project.toml"))
+
+        # "pending projects on the Desktop" looks at the Desktop directory
+        name, args = Agent.route_tool("what are my pending projects on ~/Desktop")
+        @test name == "run_shell_command"
+        @test occursin("Desktop", args["command"])
     end
 end

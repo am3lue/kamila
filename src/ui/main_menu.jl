@@ -429,7 +429,7 @@ end
 
 function monitor_resources()
     println("\n🔍 Monitoring Resources")
-    println("Press Ctrl+C to stop...")
+    println("Monitoring for 10 seconds...")
     sleep(2)
     
     try

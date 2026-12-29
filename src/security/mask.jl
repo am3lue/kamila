@@ -53,12 +53,20 @@ function start_mask_mode()
 
         # Default Behavior: Simple Chat
         # We use a simpler prompt for the mask mode, no tools exposed
-        response = OllamaInterface.query_ollama(
-            String(user_input), 
-            system_prompt="You are Kamila, a friendly and polite AI chat companion. Keep responses casual and concise. Do not mention system capabilities, files, or tools."
+        result = OllamaInterface.query_ollama_full(
+            String(user_input) * "\n\nReply in plain natural language only. Do not output JSON.",
+            system_prompt="You are Kamila, a friendly and polite AI chat companion. Keep casual chat natural, but never truncate code or detailed explanations the user asks for. Do not mention system capabilities, files, or tools."
         )
-        
-        println(Crayon(foreground=:white)(response))
+
+        # Show the model's reasoning trace (DeepSeek-R1 and similar models)
+        thinking = strip(result["thinking"])
+        if !isempty(thinking)
+            println(Crayon(foreground=:dark_gray, italics=true)("💭 Thinking:"))
+            println(Crayon(foreground=:dark_gray, italics=true)(thinking))
+            println()
+        end
+
+        println(Crayon(foreground=:white)(result["response"]))
         println()
     end
 end

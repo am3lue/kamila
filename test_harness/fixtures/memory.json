@@ -1,0 +1,64 @@
+{
+  "user_alias": "Blue",
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Buy milk",
+      "description": "",
+      "category": "errands",
+      "priority": 2,
+      "estimated_time": 15,
+      "due_date": "2026-12-06",
+      "created_date": "2026-12-01",
+      "completed": false,
+      "completed_date": "",
+      "tags": []
+    },
+    {
+      "id": 2,
+      "title": "Ship harness",
+      "description": "",
+      "category": "work",
+      "priority": 4,
+      "estimated_time": 120,
+      "due_date": "",
+      "created_date": "2026-12-02",
+      "completed": true,
+      "completed_date": "2026-12-05",
+      "tags": []
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Shipped harness",
+      "description": "First working version",
+      "date": "2026-12-05"
+    }
+  ],
+  "goals": [
+    {
+      "id": 1,
+      "goal": "Finish thesis",
+      "category": "study",
+      "priority": 3,
+      "completed": false,
+      "created_date": "2026-12-01",
+      "completed_date": ""
+    },
+    {
+      "id": 2,
+      "goal": "Abandon thesis",
+      "category": "study",
+      "priority": 1,
+      "completed": false,
+      "created_date": "2026-12-01",
+      "completed_date": ""
+    }
+  ],
+  "usage_stats": {
+    "useful_activities": 3,
+    "total_activities": 4,
+    "productivity_percentage": 75.0
+  },
+  "last_updated": "2026-12-05T09:00:00"
+}

@@ -43,6 +43,29 @@ module MockKamilaEnv
         end
     end
 
+    # Mock WebRetrieval
+    module WebRetrieval
+        struct WebSearchConfig
+            search_engine::String
+            max_results::Int
+            extract_model::String
+            timeout::Int
+            user_agent::String
+        end
+        WebSearchConfig(; search_engine="duckduckgo", max_results=5, extract_model="qwen2.5-coder:0.5b", timeout=30, user_agent="test") = WebSearchConfig(search_engine, max_results, extract_model, timeout, user_agent)
+        
+        function search_and_index(query; rag_module=nothing)
+            return (true, 1, String[])
+        end
+    end
+
+    # Mock RAG
+    module RAG
+        function add_document(doc_id, content, metadata)
+            return true
+        end
+    end
+
     # Now include the tools.jl file
     # We use include such that the relative path works
     include("../src/ai/tools.jl")

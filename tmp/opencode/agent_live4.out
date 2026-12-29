@@ -1,0 +1,26 @@
+[2J[H[1m[32m╭──── [0mKamila Agent Mode[1m[32m ───────────────────────────────────────────╮[22m[39m[0m[22m[39m[1m[32m
+[1m[32m│[22m[39m  [96mType your request naturally. Kamila can use tools to help you.[0m  [1m[32m│[22m[39m
+[1m[32m│[22m[39m                                                                  [1m[32m│[22m[39m
+[1m[32m│[22m[39m  [1mCommands:[0m                                                       [1m[32m│[22m[39m
+[1m[32m│[22m[39m  [33m/help[0m     - Show available commands                             [1m[32m│[22m[39m
+[1m[32m│[22m[39m  [33m/clear[0m    - Clear the screen                                    [1m[32m│[22m[39m
+[1m[32m│[22m[39m  [33m/thinking[0m - Toggle the thinking display                         [1m[32m│[22m[39m
+[1m[32m│[22m[39m  [33m/exit[0m     - Return to main menu                                 [1m[32m│[22m[39m
+[1m[32m│[22m[39m                                                                  [1m[32m│[22m[39m
+[0m[1m[32m╰──────────────────────────────────────────────────────────────────╯[22m[39m[0m[0m
+
+
+[32;1mUser [kamila] > [0m[33;3mThinking...[39;23m                    
+[90;1m💭 Thinking:[39;22m
+[90;3mOkay, so I'm trying to figure out how to respond when the user says "hi." The goal is to keep it simple and natural, without any jargon or technical terms. Since it's a personal greeting, just saying "Hi!" should work. I don't want to overcomplicate it because the user specifically asked for plain natural language with no JSON or tool calls.[39;23m
+[90;3m[39;23m
+[90;3mI should make sure to keep it short and avoid any extra explanations or emojis. Just a straightforward "Hi!" would be perfect here. No need to mention anything else unless it's part of a conversation, but since this is a greeting, it's safe and fits the user's request perfectly.[39;23m
+
+
+[34m╭──── [0mKamila[34m ────────────────────────────────────────────────────────────────╮[39m[0m[39m
+[34m│[39m  Hi!                                                                       [34m│[39m
+[0m[34m╰────────────────────────────────────────────────────────────────────────────╯[39m[0m[0m
+
+
+
+[32;1mUser [kamila] > [0m[90mExiting Agent Mode...[39m
